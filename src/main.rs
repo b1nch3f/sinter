@@ -1,6 +1,8 @@
 mod rng;
 
 fn main() {
-    let seed = rng::prng(42);
-    println!("seed: {seed}");
+    let mut rng = rng::Rng::new(42);
+    println!("{}", rng.random());
+    println!("{}", rng.random());
+    println!("{}", rng.random());
 }
